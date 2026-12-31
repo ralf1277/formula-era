@@ -3,7 +3,7 @@ A vibecoded 3D racing game made with Unity. Drive Formula cars from 1990 to 2026
 
  Download the latest version (Windows)
 
-🇬🇧 English · 🇪🇪 Eesti keeles
+https://github.com/ralf1277/formula-era/releases/tag/v1.6
 
 English
 How to play
